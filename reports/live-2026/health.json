@@ -1,9 +1,9 @@
 {
-  "last_success_at": "2026-11-21T07:05:06.533089+00:00",
-  "checked_at": "2026-11-21T07:04:52.176310+00:00",
-  "duration_seconds": 14.357,
+  "last_success_at": "2026-11-21T16:08:32.098435+00:00",
+  "checked_at": "2026-11-21T16:08:19.068259+00:00",
+  "duration_seconds": 13.03,
   "status": "ok",
-  "source_fetched_at": "2026-11-21T07:05:05.285186+00:00",
+  "source_fetched_at": "2026-11-21T16:08:30.442294+00:00",
   "failures": [],
   "events": [
     {
@@ -40,9 +40,9 @@
     },
     {
       "event_id": "2026-21",
-      "state": "qualifying_unavailable",
-      "qualifying_drivers": 0,
-      "archived_drivers": 0,
+      "state": "unverified_archive_commit",
+      "qualifying_drivers": 22,
+      "archived_drivers": 22,
       "result_drivers": 0,
       "warnings": []
     },
