@@ -1,9 +1,9 @@
 {
-  "last_success_at": "2026-11-08T22:03:41.743005+00:00",
-  "checked_at": "2026-11-08T22:03:27.058232+00:00",
-  "duration_seconds": 14.685,
+  "last_success_at": "2026-11-21T07:05:06.533089+00:00",
+  "checked_at": "2026-11-21T07:04:52.176310+00:00",
+  "duration_seconds": 14.357,
   "status": "ok",
-  "source_fetched_at": "2026-11-08T22:03:40.588516+00:00",
+  "source_fetched_at": "2026-11-21T07:05:05.285186+00:00",
   "failures": [],
   "events": [
     {
@@ -40,7 +40,7 @@
     },
     {
       "event_id": "2026-21",
-      "state": "waiting_for_qualifying",
+      "state": "qualifying_unavailable",
       "qualifying_drivers": 0,
       "archived_drivers": 0,
       "result_drivers": 0,
