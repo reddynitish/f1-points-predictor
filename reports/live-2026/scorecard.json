@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-09T01:44:01.421963+00:00",
+  "generated_at": "2026-11-22T17:48:55.739315+00:00",
   "races": [
     {
       "event_id": "2026-17",
@@ -500,6 +500,132 @@
         },
         {
           "driver_id": "bortoleto",
+          "scored_points": 0,
+          "race_points": 0.0
+        }
+      ]
+    },
+    {
+      "event_id": "2026-21",
+      "circuit_id": "vegas",
+      "forecast_created_at": "2026-11-21T16:08:32.015136+00:00",
+      "archive_committed_at": "2026-11-21T16:08:32+00:00",
+      "git_commit": "aa9a06031653375ea72ed05597c926689a8c5763",
+      "drivers": 22,
+      "brier_B1": 0.16430000636363634,
+      "brier_M1": 0.15974186363636364,
+      "top10_hits_B1": 7,
+      "confident_predictions": 5,
+      "confident_scored": 4,
+      "archive": "2026-21-prospective.json",
+      "outcomes": [
+        {
+          "driver_id": "antonelli",
+          "scored_points": 1,
+          "race_points": 12.0
+        },
+        {
+          "driver_id": "max_verstappen",
+          "scored_points": 1,
+          "race_points": 25.0
+        },
+        {
+          "driver_id": "russell",
+          "scored_points": 1,
+          "race_points": 2.0
+        },
+        {
+          "driver_id": "norris",
+          "scored_points": 1,
+          "race_points": 18.0
+        },
+        {
+          "driver_id": "hadjar",
+          "scored_points": 0,
+          "race_points": 0.0
+        },
+        {
+          "driver_id": "arvid_lindblad",
+          "scored_points": 0,
+          "race_points": 0.0
+        },
+        {
+          "driver_id": "piastri",
+          "scored_points": 1,
+          "race_points": 15.0
+        },
+        {
+          "driver_id": "lawson",
+          "scored_points": 0,
+          "race_points": 0.0
+        },
+        {
+          "driver_id": "gasly",
+          "scored_points": 1,
+          "race_points": 10.0
+        },
+        {
+          "driver_id": "colapinto",
+          "scored_points": 1,
+          "race_points": 8.0
+        },
+        {
+          "driver_id": "leclerc",
+          "scored_points": 1,
+          "race_points": 1.0
+        },
+        {
+          "driver_id": "hamilton",
+          "scored_points": 1,
+          "race_points": 6.0
+        },
+        {
+          "driver_id": "hulkenberg",
+          "scored_points": 0,
+          "race_points": 0.0
+        },
+        {
+          "driver_id": "sainz",
+          "scored_points": 1,
+          "race_points": 4.0
+        },
+        {
+          "driver_id": "bortoleto",
+          "scored_points": 0,
+          "race_points": 0.0
+        },
+        {
+          "driver_id": "albon",
+          "scored_points": 0,
+          "race_points": 0.0
+        },
+        {
+          "driver_id": "rafael_camara",
+          "scored_points": 0,
+          "race_points": 0.0
+        },
+        {
+          "driver_id": "perez",
+          "scored_points": 0,
+          "race_points": 0.0
+        },
+        {
+          "driver_id": "alonso",
+          "scored_points": 0,
+          "race_points": 0.0
+        },
+        {
+          "driver_id": "stroll",
+          "scored_points": 0,
+          "race_points": 0.0
+        },
+        {
+          "driver_id": "bottas",
+          "scored_points": 0,
+          "race_points": 0.0
+        },
+        {
+          "driver_id": "bearman",
           "scored_points": 0,
           "race_points": 0.0
         }
