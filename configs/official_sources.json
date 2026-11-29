@@ -22,6 +22,28 @@
         "Aston Martin": "aston_martin",
         "Cadillac": "cadillac"
       }
+    },
+    "2026-22": {
+      "season": 2026,
+      "round": 22,
+      "circuit_id": "losail",
+      "race": "1301",
+      "slug": "qatar",
+      "title_contains": "QATAR",
+      "expected_rows": 22,
+      "teams": {
+        "Red Bull Racing": "red_bull",
+        "Ferrari": "ferrari",
+        "Mercedes": "mercedes",
+        "McLaren": "mclaren",
+        "Alpine": "alpine",
+        "Racing Bulls": "rb",
+        "Audi": "audi",
+        "Haas F1 Team": "haas",
+        "Williams": "williams",
+        "Aston Martin": "aston_martin",
+        "Cadillac": "cadillac"
+      }
     }
   }
 }
