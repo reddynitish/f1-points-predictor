@@ -42,7 +42,7 @@ It's a production-style educational ML system. The data is cached and audited, a
 Forecasts saved after qualifying and committed **before** each race, then scored automatically once results are published ([how it works](#live-forecasts)).
 
 <!-- live-scorecard:start -->
-**5 live race(s): 7.8 / 10 correct top-10 picks on average; 24 of 25 drivers given 80%+ scored.**
+**6 live race(s): 8.0 / 10 correct top-10 picks on average; 29 of 30 drivers given 80%+ scored.**
 
 | Race | Circuit | Top-10 picks correct | Brier | 80%+ picks that scored | Forecast saved |
 |---|---|---:|---:|---:|---|
@@ -51,6 +51,7 @@ Forecasts saved after qualifying and committed **before** each race, then scored
 | 2026-19 | rodriguez | 8 / 10 | 0.134 | 5 / 5 | [2026-10-31T23:23 UTC](predictions/2026-19-prospective.json) |
 | 2026-20 | interlagos | 7 / 10 | 0.132 | 5 / 5 | [2026-11-08T01:26 UTC](predictions/2026-20-prospective.json) |
 | 2026-21 | vegas | 7 / 10 | 0.164 | 4 / 5 | [2026-11-21T16:08 UTC](predictions/2026-21-prospective.json) |
+| 2026-22 | losail | 9 / 10 | 0.094 | 5 / 5 | [2026-11-29T01:13 UTC](predictions/2026-22-prospective.json) |
 <!-- live-scorecard:end -->
 
 ## How it works
